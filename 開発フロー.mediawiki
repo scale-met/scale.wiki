@@ -24,7 +24,7 @@ gitに初期設定（コミット時の名前）を設定します。
 
 * git-flow の version が 0.4.1 以下の方 (mac ports で git-flow をインストールした方)
  % git clone git@github.com:scale-met/scale-dev -b master
- % cd scale
+ % cd scale-dev
  % git checkout -t origin/develop
  % git flow init -d
 
