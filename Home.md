@@ -17,5 +17,5 @@
 <br/>
 
 * リリース版に関するユーザーのための情報
-    * [Information about released version](Information_about_released_version)
+    * [[Information about released version]]
 <br/>
