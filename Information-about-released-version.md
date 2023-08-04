@@ -15,6 +15,6 @@
 [namelist.grads_boundary.FNL.2021032212-present](https://scale.riken.jp/archives/wiki/5.4.x/namelist.grads_boundary.FNL.2021032212-present)
 
 
-## gcc version for compiling
+## Gcc version for compiling
 
 SCALE 5.4.x cannot be compiled on gfortran versions 10 and above.
