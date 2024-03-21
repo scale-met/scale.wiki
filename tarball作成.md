@@ -40,7 +40,7 @@ Web公開用のtarballの作成手順を記す。
    * 生成されたドキュメントをリネームしつつカレントにコピー (後ほどWebにアップロードするためのファイル)
 
      $ cp scale-X.X.X/doc/users-guide/jp/scale_users_guide.pdf    ./scale_users_guide.vX.X.X.pdf  
-     $ cp scale-5.3.1/doc/users-guide/en/scale_users_guide_En.pdf ./scale_users_guide_En.vX.X.X.pdf  
+     $ cp scale-X.X.X/doc/users-guide/en/scale_users_guide_En.pdf ./scale_users_guide_En.vX.X.X.pdf  
 
    * 不要なファイル(PDF以外)を削除
 
