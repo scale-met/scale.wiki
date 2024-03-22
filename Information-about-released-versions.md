@@ -1,4 +1,4 @@
-# ver. 5.4.x
+# ver. 5.5.x and 5.4.x
 
 ## A shell script to convert FNL grib files to binary files for SCALE init
 
@@ -15,6 +15,6 @@
 [namelist.grads_boundary.FNL.2021032212-present](https://scale.riken.jp/archives/wiki/5.4.x/namelist.grads_boundary.FNL.2021032212-present)
 
 
-## Gcc version for compiling
+## GCC version for compiling
 
-SCALE 5.4.x cannot be compiled on gfortran versions 10 and above.
+SCALE cannot be compiled on gfortran versions 10 and above.
