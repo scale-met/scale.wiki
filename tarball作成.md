@@ -13,9 +13,9 @@ Web公開用のtarballの作成手順を記す。
 2. git 関連ファイルの削除
 
    $ rm -f scale-X.X.X/.gitignore  
-   $ rm -f scale-X.X.X/.gitmodules 
-   $ rm -f scale-X.X.X/.gitlab-ci.yml 
-   $ rm -rf scale-X.X.X/.github
+   $ rm -f scale-X.X.X/.gitmodules  
+   $ rm -f scale-X.X.X/.gitlab-ci.yml  
+   $ rm -rf scale-X.X.X/.github  
    $ rm -rf scale-X.X.X/.git  
 
 3. ドキュメントの作成
