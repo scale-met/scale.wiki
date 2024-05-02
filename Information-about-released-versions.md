@@ -20,7 +20,15 @@ We are currently working on a modification that will allow older MPI compilers t
 <br/>
 [namelist.grads_boundary.FNL.2021032212-present](https://scale.riken.jp/archives/wiki/5.4.x/namelist.grads_boundary.FNL.2021032212-present)
 
-
 ## GCC version for compiling
 
 SCALE cannot be compiled on gfortran versions 10 and above.
+
+
+# ver. 5.3.x
+SCALE-5.3.x cannot be compiled with the intel compiler version 19.0.3.199 or later due to a bug in the compiler. Download [Makefile](https://scale.riken.jp/archives/Makefile) and replace scalelib/src/Makefile with the file to compile by the intel compiler.
+
+
+# ver. 5.2.x
+Parameter input files MSTRNX parameter files (scale/scale-rm/test/data/rad) were updated in version 5.2. It is recommended to use the new parameter files provided in the source code, when using the version 5.2 or later.
+
