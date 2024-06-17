@@ -1,8 +1,11 @@
 # ver. 5.5.x
-### MPI Fortran08 binding interface (5.5.1)
+### MPI Fortran08 binding interface (5.5.2)
 SCALE now uses the MPI Fortran08 binding interface (mod_f08) starting with 5.5.1.
-Therefore, older MPI compilers that do not support the mod_f08 interface cannot be used.
-We are currently working on a modification that will allow older MPI compilers that do not support mod_f08 to compile.
+If your are using an MPI compiler that does not support the mod_f08 interface, use the envorinmental variable ```SCALE_COMPAT_MPI``` at compile time.
+
+e.g.,
+
+```make -j 4 SCALE_COMPAT_MPI=T```
 
 
 # ver. 5.4.x
