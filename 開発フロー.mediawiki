@@ -2,7 +2,7 @@
 
 * SCALEは、主に Fortran90で書かれています。(一部 C を含みます)
 * ソースは、gitで管理されています
-* gitリポジトリのアクセスは、gitlabにて管理されています。
+* gitリポジトリのアクセスは、github にて管理されています。
 * ブランチのポリシーは、"A successful Git branching model"（ http://nvie.com/posts/a-successful-git-branching-model/ ）に従います。
 * git-flowを使うことを推奨します
 
