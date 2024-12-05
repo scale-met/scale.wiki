@@ -9,7 +9,7 @@ e.g.,
 
 
 ### Stack size (5.5.4 and later)
-For versions 5.5.4 and later, it is strongly recommended to set the stack size to unlimited when you use the Intel compiler as follows.
+For versions 5.5.4 and later, it is strongly recommended to set the stack size to unlimited using the Intel compiler to avoid a segmentation fault due to stack overflow, as follows:
 
 ```ulimit -s unlimited```
 
