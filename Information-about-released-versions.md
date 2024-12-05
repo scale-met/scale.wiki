@@ -1,11 +1,17 @@
 # ver. 5.5.x
-### MPI Fortran08 binding interface (5.5.2)
+### MPI Fortran08 binding interface (5.5.2 and later)
 SCALE now uses the MPI Fortran08 binding interface (mod_f08) starting with 5.5.1.
 If your are using an MPI compiler that does not support the mod_f08 interface, use the envorinmental variable ```SCALE_COMPAT_MPI``` at compile time.
 
 e.g.,
 
 ```make -j 4 SCALE_COMPAT_MPI=T```
+
+
+### Stack size (5.5.4 and later)
+For versions 5.5.4 and later, it is strongly recommended to set the stack size to unlimited as follows.
+
+```ulimit -s unlimited```
 
 
 # ver. 5.4.x
