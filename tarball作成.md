@@ -49,7 +49,7 @@ Web公開用のtarballの作成手順を記す。
      $ find scale-X.X.X/doc/users-guide/jp -mindepth 1 -not -name '*.pdf' | xargs rm -rf  
      $ find scale-X.X.X/doc/users-guide/en -mindepth 1 -not -name '*.pdf' | xargs rm -rf  
      $ find scale-X.X.X/doc/users-guide/gm -mindepth 1 -not -name '*.pdf' | xargs rm -rf  
-     $ find scale-X.X.X/doc/users-guide/gm_jo -mindepth 1 -not -name '*.pdf' | xargs rm -rf  
+     $ find scale-X.X.X/doc/users-guide/gm_jp -mindepth 1 -not -name '*.pdf' | xargs rm -rf  
 
 5. リファレンスマニュアルの生成
    * Doxygenの実行
@@ -70,7 +70,7 @@ Web公開用のtarballの作成手順を記す。
    $ md5sum scale-X.X.X.tar.gz > scale-X.X.X.tar.gz.md5  
   
 6. web server へアップする。
-   * Box の r-ccs_climate_ext/Projects/SCALE/Web/download/archives に配置する
+   * r-ccs cloud の /lvs0/rccs-ccsrt/share/scale-web/archives に配置する
    * 自動で、web server と同期される
 
 7. アップした後、ファイルサイズやmd5-checksumなどを含め更新情報をhtmlに記載する。
