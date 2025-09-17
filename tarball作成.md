@@ -4,7 +4,7 @@ Web公開用のtarballの作成手順を記す。
 1.  git clone し、ディレクトリ名を変更する
    * レポジトリの clone
 
-     $ git clone git@github.com:scale-met/scale.git -b master
+     $ git clone git@github.com:scale-met/scale.git -b main
 
    * ディレクトリ名を変更(バージョン番号のサフィックスを付ける)
      
