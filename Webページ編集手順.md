@@ -1,5 +1,11 @@
 SCALE Webページを修正するための手順
 
+**方法1:**
+
+gitlab 上で編集
+
+**方法2:**
+
 1. ローカルの作業環境に jekyll (ジキル) をインストール．
 
 2. ローカルに、scale-met/scale-web を git clone する．
@@ -22,7 +28,7 @@ SCALE Webページを修正するための手順
 
 5. サイトをプレビューするには、`http://localhost:4000` をウェブブラウザで開く．
 
-6. ファイル類は、Dropboxの下に置く．
+6. ファイル類は、R-CCS cloudサーバー の該当ディレクトリの下に置く．
 
 - 参考ページ：
 https://kramdown.gettalong.org/quickref.html
