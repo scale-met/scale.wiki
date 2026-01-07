@@ -14,6 +14,11 @@ For versions 5.5.4 and later, it is strongly recommended to set the stack size t
 ```ulimit -s unlimited```
 
 
+### Namelist file to read FNL data
+The plev list in the namelist file (namelist.grads_boundary.FNL.2021032212-present) used to read FNL data contained an error: 1500 and 2000 Pa were in the wrong order. If you are reading data from 12 UTC on March 22, 2021 onward, please use the namelist file shown below.
+<br/>
+[namelist.grads_boundary.FNL.2021032212-present](https://scale.riken.jp/archives/wiki/5.4.x/namelist.grads_boundary.FNL.2021032212-present)
+
 # ver. 5.4.x
 ### A shell script to convert FNL grib files to binary files for SCALE init
 
