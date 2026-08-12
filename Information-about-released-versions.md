@@ -19,10 +19,12 @@ The plev list in the namelist file (namelist.grads_boundary.FNL.2021032212-prese
 <br/>
 [namelist.grads_boundary.FNL.2021032212-present](https://scale.riken.jp/archives/wiki/5.4.x/namelist.grads_boundary.FNL.2021032212-present)
 
-### Fail to build SCALE library when using recent versions of NetCDF library (e.g., NetCDF 4.9.3)
-scalelib/src/file/scale_file_netcdf.c uses _FillValue macro defined in NetCDF library. However, because it has been replaced with the new NC_FillValue macro in recent NetCDF library, a compiling error can occur. To avoid it, older versions of NetCDF library should be used. We have corrected this problem in develop branch.
+### Problem in building the SCALE library when using recent versions of NetCDF library (e.g., NetCDF 4.9.3)
+scalelib/src/file/scale_file_netcdf.c uses _FillValue macro defined in the NetCDF library. However, because it has been replaced with the new NC_FillValue macro in recent versions of NetCDF library, a compiling error can occur. To avoid it, older versions of NetCDF library should be used. We have corrected this problem in develop branch.
 
-
+### Building SCALE using the LLVM-based Intel compiler (ifx)
+Intel® Fortran Compiler Classic (ifort) is now discontinued in oneAPI 2025 release. When ifx is used, please use the following Makedef file.
+[Makedef.Linux64-llvm-intel-impi](https://github.com/user-attachments/files/18313679/Makedef.Linux64-llvm-intel-impi.txt)
 
 # ver. 5.4.x
 ### A shell script to convert FNL grib files to binary files for SCALE init
