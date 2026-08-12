@@ -20,7 +20,7 @@ The plev list in the namelist file (namelist.grads_boundary.FNL.2021032212-prese
 [namelist.grads_boundary.FNL.2021032212-present](https://scale.riken.jp/archives/wiki/5.4.x/namelist.grads_boundary.FNL.2021032212-present)
 
 ### Fail to build SCALE library when using recent versions of NetCDF library (e.g., NetCDF 4.9.3)
-scalelib/src/file/scale_file_netcdf.c uses _FillValue macro defined in NetCDF library. However, because it has been replaced with the new NC_FillValue macro in recent NetCDF library, a compiling error can occur. To avoid the error, older versions of NetCDF library should be used. We have corrected this problem in develop branch.
+scalelib/src/file/scale_file_netcdf.c uses _FillValue macro defined in NetCDF library. However, because it has been replaced with the new NC_FillValue macro in recent NetCDF library, a compiling error can occur. To avoid it, older versions of NetCDF library should be used. We have corrected this problem in develop branch.
 
 
 
