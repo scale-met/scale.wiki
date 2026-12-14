@@ -19,7 +19,7 @@ or download the archive directly:
 
 Please download the PDF from the links below instead.
 
-SCALE Users Guide version 5.5.5 (Japanese) — download
-SCALE Users Guide version 5.5.5 (English) — download
+- [SCALE Users Guide version 5.5.5 (Japanese)](https://raw.githubusercontent.com/wiki/scale-met/scale/scale_users_guide_5.5.5_jp.pdf)
+- [SCALE Users Guide version 5.5.5 (English)](https://raw.githubusercontent.com/wiki/scale-met/scale/scale_users_guide_5.5.5_en.pdf)
 
 We will update this page when the website is restored. We apologize for the inconvenience.
