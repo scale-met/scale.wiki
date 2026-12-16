@@ -1,6 +1,8 @@
 The SCALE website has been unreachable since December 11, 2026.
 Until it is restored, please obtain the release package from the links below.
 
+If you have any questions or requests, please contact us at <img src="https://raw.githubusercontent.com/wiki/scale-met/scale/scale_address_MF.gif" width="200" alt="contact address" />
+
 ### Release package (recommended)
 
 This is the same package that was distributed on the SCALE website.

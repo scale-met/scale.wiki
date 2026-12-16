@@ -2,6 +2,8 @@
 The SCALE website has been unreachable since December 11, 2026.
 Until it is restored, please obtain the source code and the users guide from [[here|Notice: SCALE website temporarily unavailable]].
 
+If you have any questions or requests, please contact us at <img src="https://raw.githubusercontent.com/wiki/scale-met/scale/scale_address_MF.gif" width="200" alt="contact address" />
+
 # ver. 5.5.x
 ### MPI Fortran08 binding interface (5.5.2 and later)
 SCALE now uses the MPI Fortran08 binding interface (mod_f08) starting with 5.5.1.
